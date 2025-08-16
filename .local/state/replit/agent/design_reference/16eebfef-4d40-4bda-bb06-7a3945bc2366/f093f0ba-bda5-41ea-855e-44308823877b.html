@@ -1,0 +1,585 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIB - Men in Black | Elite Minecraft Clan</title>
+    <meta name="description" content="Join MIB (Men in Black) - Elite Minecraft clan on swiftsmp.net. Professional gaming community with skilled players.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'orbitron': ['Orbitron', 'monospace'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'neon-green': '#00FF88',
+                        'neon-blue': '#00CCFF', 
+                        'neon-purple': '#AA00FF',
+                        'dark-gray': '#1a1a1a',
+                        'darker-gray': '#0d0d0d',
+                    },
+                    animation: {
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite alternate',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        'pulse-glow': {
+                            '0%': { boxShadow: '0 0 5px #00FF88, 0 0 10px #00FF88, 0 0 15px #00FF88' },
+                            '100%': { boxShadow: '0 0 10px #00FF88, 0 0 20px #00FF88, 0 0 30px #00FF88' }
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        },
+                        'glow': {
+                            '0%': { textShadow: '0 0 5px currentColor' },
+                            '100%': { textShadow: '0 0 20px currentColor, 0 0 30px currentColor' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background: linear-gradient(135deg, #000000 0%, #0d0d0d 50%, #1a1a1a 100%);
+            min-height: 100vh;
+        }
+        
+        .neon-border {
+            border: 2px solid transparent;
+            background: linear-gradient(45deg, #00FF88, #00CCFF, #AA00FF) border-box;
+            -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: destination-out;
+            mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+        }
+        
+        .discord-widget {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+        }
+        
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .glow-text {
+            text-shadow: 0 0 10px currentColor;
+        }
+        
+        .btn-neon {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-neon:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 255, 136, 0.4);
+        }
+        
+        .btn-neon::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-neon:hover::before {
+            left: 100%;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white font-inter">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-neon-green/30">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="font-orbitron font-bold text-2xl text-neon-green glow-text">
+                    MIB
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="hover:text-neon-green transition-colors">Home</a>
+                    <a href="#about" class="hover:text-neon-blue transition-colors">About</a>
+                    <a href="#discord" class="hover:text-neon-purple transition-colors">Discord</a>
+                    <a href="#join" class="hover:text-neon-green transition-colors">Join</a>
+                    <a href="#leader" class="hover:text-neon-blue transition-colors">Leader</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-neon-green">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Placeholder for banner image with the provided URL -->
+        <div class="absolute inset-0 z-0">
+            <!-- MIB clan banner image -->
+            <img src="https://scontent.fsxr2-1.fna.fbcdn.net/v/t39.30808-6/295881007_5362182313828039_2965590117494012164_n.png?_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=7fR6Z7eRQ9sQ7kNvwFHBYdS&_nc_oc=AdlQQZnox1hql7IoL8I-abkMhrxP9GI89Ay_m30si7_fybyBHtLC2IotwuCXuLPU7c0&_nc_zt=23&_nc_ht=scontent.fsxr2-1.fna&_nc_gid=2eycDZ2sPxAvsunku3NVqg&oh=00_AfUESuqZ0hb2P5nwGMMMMprprRT96vmccHDjv8TJi85FDA&oe=68A6398A" 
+                 alt="MIB Men in Black clan banner" 
+                 class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/80"></div>
+        </div>
+        
+        <!-- Animated background elements -->
+        <div class="absolute inset-0 z-1">
+            <div class="absolute top-1/4 left-1/4 w-2 h-2 bg-neon-green rounded-full animate-pulse"></div>
+            <div class="absolute top-3/4 right-1/3 w-1 h-1 bg-neon-blue rounded-full animate-pulse delay-300"></div>
+            <div class="absolute bottom-1/4 left-1/2 w-1.5 h-1.5 bg-neon-purple rounded-full animate-pulse delay-500"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4">
+            <h1 class="font-orbitron font-black text-6xl md:text-8xl mb-6 animate-glow">
+                <span class="text-white">M</span><span class="text-neon-green">I</span><span class="text-white">B</span>
+            </h1>
+            <h2 class="font-orbitron font-bold text-2xl md:text-4xl mb-4 text-neon-blue glow-text">
+                MEN IN BLACK
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300">
+                Elite Minecraft Clan • swiftsmp.net
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#discord" class="btn-neon bg-gradient-to-r from-neon-green to-neon-blue text-black font-bold py-4 px-8 rounded-lg text-lg transition-all hover:scale-105">
+                    <i class="fab fa-discord mr-2"></i>
+                    Join Discord
+                </a>
+                <a href="#about" class="btn-neon border-2 border-neon-purple text-neon-purple font-bold py-4 px-8 rounded-lg text-lg transition-all hover:bg-neon-purple hover:text-black">
+                    Learn More
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-neon-green text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Welcome/About Section -->
+    <section id="about" class="py-20 relative">
+        <!-- Gaming setup background -->
+        <div class="absolute inset-0 opacity-5">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
+                 alt="Gaming setup with neon lights" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-orbitron font-bold text-4xl md:text-6xl mb-8 text-neon-green glow-text">
+                    WELCOME TO MIB
+                </h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+                    <div class="text-left">
+                        <h3 class="font-orbitron font-bold text-2xl mb-6 text-neon-blue">
+                            Elite Gaming Community
+                        </h3>
+                        <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                            MIB (Men in Black) is a professional Minecraft clan operating on swiftsmp.net. We're not just players—we're legends in the making. Our brotherhood consists of skilled warriors, strategic masterminds, and dedicated gamers who dominate every server we touch.
+                        </p>
+                        <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                            Join our ranks and experience what it means to be part of an elite gaming organization. We pride ourselves on teamwork, skill development, and maintaining our reputation as one of the most formidable clans in the Minecraft community.
+                        </p>
+                        <div class="neon-border bg-dark-gray p-6 rounded-lg">
+                            <h4 class="font-orbitron font-bold text-xl mb-3 text-neon-purple">Server Info</h4>
+                            <p class="text-2xl font-bold text-neon-green font-mono">swiftsmp.net</p>
+                            <p class="text-gray-400 mt-2">Our home server - where legends are born</p>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <!-- Esports team professional -->
+                        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                             alt="Professional esports team in action" 
+                             class="rounded-xl shadow-2xl w-full h-auto animate-float">
+                        
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div class="bg-dark-gray p-4 rounded-lg neon-border">
+                                <div class="text-3xl font-bold text-neon-green">50+</div>
+                                <div class="text-gray-400">Members</div>
+                            </div>
+                            <div class="bg-dark-gray p-4 rounded-lg neon-border">
+                                <div class="text-3xl font-bold text-neon-blue">24/7</div>
+                                <div class="text-gray-400">Active</div>
+                            </div>
+                            <div class="bg-dark-gray p-4 rounded-lg neon-border">
+                                <div class="text-3xl font-bold text-neon-purple">#1</div>
+                                <div class="text-gray-400">Clan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discord Section -->
+    <section id="discord" class="py-20 relative">
+        <!-- Minecraft gaming background -->
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1556438064-2d7646166914?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
+                 alt="Minecraft gaming environment with blocks and landscape" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-orbitron font-bold text-4xl md:text-6xl mb-8 text-neon-purple glow-text">
+                    JOIN OUR DISCORD
+                </h2>
+                <p class="text-xl text-gray-300 mb-12">
+                    Connect with fellow clan members, coordinate strategies, and stay updated with the latest clan activities.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <!-- Discord Widget Placeholder -->
+                        <div class="discord-widget bg-darker-gray p-6 rounded-xl border border-neon-purple/30">
+                            <div class="flex items-center mb-4">
+                                <i class="fab fa-discord text-3xl text-neon-purple mr-3"></i>
+                                <div>
+                                    <h3 class="font-bold text-xl text-white">MIB Official Discord</h3>
+                                    <p class="text-gray-400">🟢 45 members online</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Simulated Discord member list -->
+                            <div class="space-y-2 mb-6">
+                                <div class="flex items-center space-x-3 text-sm">
+                                    <div class="w-8 h-8 bg-neon-green rounded-full flex items-center justify-center">
+                                        <i class="fas fa-crown text-black"></i>
+                                    </div>
+                                    <span class="text-neon-green">Leader_MIB</span>
+                                    <span class="text-green-400">🟢</span>
+                                </div>
+                                <div class="flex items-center space-x-3 text-sm">
+                                    <div class="w-8 h-8 bg-neon-blue rounded-full flex items-center justify-center">
+                                        <i class="fas fa-star text-black"></i>
+                                    </div>
+                                    <span class="text-neon-blue">Agent_Shadow</span>
+                                    <span class="text-green-400">🟢</span>
+                                </div>
+                                <div class="flex items-center space-x-3 text-sm">
+                                    <div class="w-8 h-8 bg-gray-600 rounded-full"></div>
+                                    <span class="text-gray-300">Agent_Neo</span>
+                                    <span class="text-green-400">🟢</span>
+                                </div>
+                                <div class="text-gray-500 text-sm">... and 42 more online</div>
+                            </div>
+                            
+                            <!-- TODO: Replace with actual Discord widget -->
+                            <p class="text-xs text-gray-500 italic">// TODO: Implement actual Discord widget here</p>
+                        </div>
+                    </div>
+                    
+                    <div class="order-1 md:order-2 text-left">
+                        <h3 class="font-orbitron font-bold text-2xl mb-6 text-neon-blue">
+                            Why Join Our Discord?
+                        </h3>
+                        <ul class="space-y-4 text-gray-300 mb-8">
+                            <li class="flex items-start space-x-3">
+                                <i class="fas fa-check-circle text-neon-green mt-1"></i>
+                                <span>Real-time communication with clan members</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fas fa-check-circle text-neon-green mt-1"></i>
+                                <span>Coordinate raids and strategic operations</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fas fa-check-circle text-neon-green mt-1"></i>
+                                <span>Share screenshots and achievements</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fas fa-check-circle text-neon-green mt-1"></i>
+                                <span>Get exclusive clan updates and announcements</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <i class="fas fa-check-circle text-neon-green mt-1"></i>
+                                <span>Access to voice channels for team gameplay</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="https://discord.gg/BMG2ZpqVYc" target="_blank" rel="noopener" 
+                           class="btn-neon bg-gradient-to-r from-neon-purple to-neon-blue text-white font-bold py-4 px-8 rounded-lg text-lg inline-flex items-center transition-all hover:scale-105">
+                            <i class="fab fa-discord mr-3 text-2xl"></i>
+                            Join Discord Server
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply to Join Section -->
+    <section id="join" class="py-20 relative">
+        <!-- Gaming background -->
+        <div class="absolute inset-0 opacity-5">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
+                 alt="Intense gaming session with multiple monitors and neon lighting" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="font-orbitron font-bold text-4xl md:text-6xl mb-8">
+                    <span class="text-neon-green">READY TO</span> 
+                    <span class="text-white">JOIN</span> 
+                    <span class="text-neon-blue">MIB?</span>
+                </h2>
+                
+                <div class="neon-border bg-darker-gray p-8 md:p-12 rounded-2xl mb-8">
+                    <div class="mb-8">
+                        <!-- Gaming recruitment -->
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                             alt="Gaming recruitment poster with futuristic design elements" 
+                             class="w-full h-48 object-cover rounded-lg mb-6 opacity-80">
+                    </div>
+                    
+                    <h3 class="font-orbitron font-bold text-3xl mb-6 text-neon-green glow-text">
+                        RECRUITMENT OPEN
+                    </h3>
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Want to join MIB? We're looking for dedicated players who share our commitment to excellence. 
+                        Apply directly in our Discord server and prove you have what it takes to wear the black.
+                    </p>
+                    
+                    <div class="bg-dark-gray p-6 rounded-lg mb-8 border border-neon-blue/30">
+                        <h4 class="font-orbitron font-bold text-xl mb-4 text-neon-blue">Requirements:</h4>
+                        <ul class="text-left text-gray-300 space-y-2">
+                            <li class="flex items-center space-x-3">
+                                <i class="fas fa-gamepad text-neon-green"></i>
+                                <span>Active Minecraft player on swiftsmp.net</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fas fa-users text-neon-blue"></i>
+                                <span>Team-oriented mindset</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fas fa-microphone text-neon-purple"></i>
+                                <span>Discord with working microphone</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <i class="fas fa-shield-alt text-neon-green"></i>
+                                <span>Mature and respectful behavior</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://discord.gg/BMG2ZpqVYc" target="_blank" rel="noopener"
+                       class="btn-neon bg-gradient-to-r from-neon-green via-neon-blue to-neon-purple text-black font-bold py-6 px-12 rounded-xl text-xl inline-flex items-center transition-all hover:scale-105 animate-pulse-glow">
+                        <i class="fas fa-user-plus mr-3 text-2xl"></i>
+                        APPLY NOW ON DISCORD
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Owner/Leader Section -->
+    <section id="leader" class="py-20 relative">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-orbitron font-bold text-4xl md:text-6xl mb-8 text-neon-blue glow-text">
+                    OUR LEADER
+                </h2>
+                
+                <div class="neon-border bg-darker-gray p-8 md:p-12 rounded-2xl">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div class="order-2 md:order-1 text-left">
+                            <h3 class="font-orbitron font-bold text-3xl mb-4 text-neon-green" data-bind="leader.name">
+                                [Leader Name]
+                            </h3>
+                            <div class="text-neon-purple font-bold text-xl mb-6">
+                                Founder & Commander
+                            </div>
+                            <p class="text-gray-300 text-lg leading-relaxed mb-6" data-bind="leader.description">
+                                Our fearless leader has been dominating Minecraft servers for over 5 years. With unmatched strategic thinking and leadership skills, they've built MIB from the ground up into the elite organization it is today. Their vision of excellence and brotherhood drives every member to reach their full potential.
+                            </p>
+                            
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="bg-dark-gray p-4 rounded-lg border border-neon-green/30">
+                                    <div class="text-2xl font-bold text-neon-green">5+</div>
+                                    <div class="text-gray-400 text-sm">Years Leading</div>
+                                </div>
+                                <div class="bg-dark-gray p-4 rounded-lg border border-neon-blue/30">
+                                    <div class="text-2xl font-bold text-neon-blue">100+</div>
+                                    <div class="text-gray-400 text-sm">Victories</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex space-x-4">
+                                <button class="text-neon-green hover:text-white text-2xl transition-colors">
+                                    <i class="fab fa-discord"></i>
+                                </button>
+                                <button class="text-neon-blue hover:text-white text-2xl transition-colors">
+                                    <i class="fab fa-youtube"></i>
+                                </button>
+                                <button class="text-neon-purple hover:text-white text-2xl transition-colors">
+                                    <i class="fab fa-twitch"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="order-1 md:order-2">
+                            <div class="relative">
+                                <!-- Placeholder for leader image -->
+                                <div class="w-64 h-64 mx-auto bg-gradient-to-br from-neon-green via-neon-blue to-neon-purple rounded-full p-1">
+                                    <div class="w-full h-full bg-darker-gray rounded-full flex items-center justify-center">
+                                        <div class="text-center" data-mock="true">
+                                            <i class="fas fa-user text-6xl text-gray-500 mb-4"></i>
+                                            <p class="text-gray-500 text-sm">Leader Photo</p>
+                                            <p class="text-gray-600 text-xs">[Upload here]</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Floating achievement badges -->
+                                <div class="absolute -top-2 -right-2 bg-neon-green text-black rounded-full w-12 h-12 flex items-center justify-center animate-float">
+                                    <i class="fas fa-crown text-xl"></i>
+                                </div>
+                                <div class="absolute -bottom-2 -left-2 bg-neon-purple text-white rounded-full w-10 h-10 flex items-center justify-center animate-float" style="animation-delay: 2s;">
+                                    <i class="fas fa-star text-lg"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-darker-gray border-t border-neon-green/30">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="font-orbitron font-bold text-2xl mb-4 text-neon-green">MIB</h3>
+                    <p class="text-gray-400 mb-4">Elite Minecraft clan dominating swiftsmp.net</p>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="https://discord.gg/BMG2ZpqVYc" class="text-neon-purple hover:text-white text-2xl transition-colors">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="text-neon-blue hover:text-white text-2xl transition-colors">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="text-neon-green hover:text-white text-2xl transition-colors">
+                            <i class="fab fa-twitch"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-orbitron font-bold text-lg mb-4 text-neon-blue">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-neon-green transition-colors">About MIB</a></li>
+                        <li><a href="#discord" class="hover:text-neon-green transition-colors">Discord</a></li>
+                        <li><a href="#join" class="hover:text-neon-green transition-colors">Join Us</a></li>
+                        <li><a href="#leader" class="hover:text-neon-green transition-colors">Our Leader</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-orbitron font-bold text-lg mb-4 text-neon-purple">Server Info</h4>
+                    <div class="text-gray-400">
+                        <p class="mb-2">Server IP:</p>
+                        <p class="font-mono text-xl text-neon-green">swiftsmp.net</p>
+                        <p class="mt-4 text-sm">Join our server and start your journey with MIB</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+                <p>&copy; 2024 MIB - Men in Black. All rights reserved. | Dominating since day one.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth scrolling script -->
+    <script>
+        (function() {
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Add scroll-based animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe sections for scroll animations
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+
+            // Mobile menu toggle functionality
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            const mobileMenu = document.querySelector('.md\\:flex');
+            
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle
+                    console.log('Mobile menu toggle clicked');
+                });
+            }
+
+            // Add glowing effect to buttons on hover
+            document.querySelectorAll('.btn-neon').forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.boxShadow = '0 0 30px rgba(0, 255, 136, 0.6)';
+                });
+                
+                button.addEventListener('mouseleave', function() {
+                    this.style.boxShadow = '';
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
