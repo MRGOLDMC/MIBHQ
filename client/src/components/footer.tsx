@@ -41,7 +41,6 @@ export default function Footer() {
             <h4 className="font-orbitron font-bold text-lg mb-4 neon-blue" data-testid="footer-links-title">Quick Links</h4>
             <ul className="space-y-2 text-gray-400">
               <li><a href="#about" className="hover:text-neon-green transition-colors" data-testid="footer-link-about">About MIB</a></li>
-              <li><a href="#discord" className="hover:text-neon-green transition-colors" data-testid="footer-link-discord">Discord</a></li>
               <li><a href="#join" className="hover:text-neon-green transition-colors" data-testid="footer-link-join">Join Us</a></li>
             </ul>
           </div>

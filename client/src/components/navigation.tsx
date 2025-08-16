@@ -20,9 +20,6 @@ export default function Navigation() {
             <a href="#about" className="hover:text-neon-blue transition-colors" data-testid="nav-about">
               About
             </a>
-            <a href="#discord" className="hover:text-neon-purple transition-colors" data-testid="nav-discord">
-              Discord
-            </a>
             <a href="#join" className="hover:text-neon-green transition-colors" data-testid="nav-join">
               Join
             </a>
@@ -48,9 +45,6 @@ export default function Navigation() {
             </a>
             <a href="#about" className="block hover:text-neon-blue transition-colors py-2" data-testid="mobile-nav-about">
               About
-            </a>
-            <a href="#discord" className="block hover:text-neon-purple transition-colors py-2" data-testid="mobile-nav-discord">
-              Discord
             </a>
             <a href="#join" className="block hover:text-neon-green transition-colors py-2" data-testid="mobile-nav-join">
               Join

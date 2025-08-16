@@ -1,7 +1,6 @@
 import Navigation from "@/components/navigation";
 import BannerSection from "@/components/banner-section";
 import WelcomeSection from "@/components/welcome-section";
-import DiscordSection from "@/components/discord-section";
 import JoinSection from "@/components/join-section";
 import Footer from "@/components/footer";
 import { useEffect } from "react";
@@ -62,7 +61,6 @@ export default function Home() {
       <Navigation />
       <BannerSection />
       <WelcomeSection />
-      <DiscordSection />
       <JoinSection />
       <Footer />
     </div>
