@@ -1,4 +1,5 @@
 import { Check, Crown, Star } from "lucide-react";
+import entityAvatar from "@assets/image_1755344555884.png";
 
 export default function DiscordSection() {
   return (
@@ -43,9 +44,11 @@ export default function DiscordSection() {
                     {/* Avatar */}
                     <div className="relative flex-shrink-0">
                       <div className="w-20 h-20 bg-gradient-to-br from-neon-purple via-neon-blue to-neon-green rounded-full p-1">
-                        <div className="w-full h-full bg-darker-gray rounded-full flex items-center justify-center">
-                          <Crown className="w-8 h-8 neon-gold" />
-                        </div>
+                        <img 
+                          src={entityAvatar} 
+                          alt="EntityXero Avatar" 
+                          className="w-full h-full rounded-full object-cover"
+                        />
                       </div>
                       {/* Online Status */}
                       <div className="absolute -bottom-1 -right-1 w-6 h-6 bg-neon-green rounded-full border-2 border-darker-gray flex items-center justify-center">
