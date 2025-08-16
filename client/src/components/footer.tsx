@@ -58,6 +58,15 @@ export default function Footer() {
         
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
           <p data-testid="footer-copyright">&copy; 2024 MIB - Men in Black. All rights reserved. | Dominating since day one.</p>
+          <div className="mt-4">
+            <a 
+              href="/mrgoldmc" 
+              className="neon-gold hover:text-white transition-all duration-300 text-lg font-orbitron font-bold glow-text hover:scale-105 inline-block"
+              data-testid="website-credit"
+            >
+              Website by MRGOLDMC
+            </a>
+          </div>
         </div>
       </div>
     </footer>

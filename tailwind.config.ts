@@ -64,6 +64,7 @@ export default {
         "neon-green": "var(--neon-green)",
         "neon-blue": "var(--neon-blue)",
         "neon-purple": "var(--neon-purple)",
+        "neon-gold": "var(--neon-gold)",
         "dark-gray": "var(--dark-gray)",
         "darker-gray": "var(--darker-gray)",
       },

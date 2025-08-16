@@ -44,6 +44,7 @@
   --neon-green: hsl(152 100% 50%);
   --neon-blue: hsl(195 100% 50%);
   --neon-purple: hsl(280 100% 50%);
+  --neon-gold: hsl(45 100% 50%);
   --dark-gray: hsl(0 0% 10.1961%);
   --darker-gray: hsl(0 0% 5.0980%);
 }
@@ -99,6 +100,10 @@
     color: var(--neon-purple);
   }
   
+  .neon-gold {
+    color: var(--neon-gold);
+  }
+  
   .bg-neon-green {
     background-color: var(--neon-green);
   }
@@ -109,6 +114,10 @@
   
   .bg-neon-purple {
     background-color: var(--neon-purple);
+  }
+  
+  .bg-neon-gold {
+    background-color: var(--neon-gold);
   }
   
   .bg-dark-gray {
