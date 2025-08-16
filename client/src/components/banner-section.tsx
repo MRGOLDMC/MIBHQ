@@ -1,4 +1,5 @@
 import { ChevronDown } from "lucide-react";
+import bannerImage from "@assets/men-in-black-ii-movie-poster-nn4prz3pp13koo8o_1755339748041.jpg";
 
 export default function BannerSection() {
   return (
@@ -6,7 +7,7 @@ export default function BannerSection() {
       {/* Banner Image Background */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://scontent.fsxr2-1.fna.fbcdn.net/v/t39.30808-6/295881007_5362182313828039_2965590117494012164_n.png?_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=7fR6Z7eRQ9sQ7kNvwFHBYdS&_nc_oc=AdlQQZnox1hql7IoL8I-abkMhrxP9GI89Ay_m30si7_fybyBHtLC2IotwuCXuLPU7c0&_nc_zt=23&_nc_ht=scontent.fsxr2-1.fna&_nc_gid=2eycDZ2sPxAvsunku3NVqg&oh=00_AfUESuqZ0hb2P5nwGMMMMprprRT96vmccHDjv8TJi85FDA&oe=68A6398A"
+          src={bannerImage}
           alt="MIB Men in Black clan banner" 
           className="w-full h-full object-cover opacity-60"
           data-testid="banner-image"

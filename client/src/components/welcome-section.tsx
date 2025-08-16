@@ -18,9 +18,6 @@ export default function WelcomeSection() {
           
           <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
             <div className="text-left">
-              <h3 className="font-orbitron font-bold text-2xl mb-6 neon-blue" data-testid="elite-gaming-title">
-                Elite Gaming Community
-              </h3>
               <p className="text-lg text-gray-300 mb-6 leading-relaxed" data-testid="description-1">
                 MIB (Men in Black) is a professional Minecraft clan operating on swiftsmp.net. We're not just players—we're legends in the making. Our brotherhood consists of skilled warriors, strategic masterminds, and dedicated gamers who dominate every server we touch.
               </p>
