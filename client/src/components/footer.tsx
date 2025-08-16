@@ -43,7 +43,6 @@ export default function Footer() {
               <li><a href="#about" className="hover:text-neon-green transition-colors" data-testid="footer-link-about">About MIB</a></li>
               <li><a href="#discord" className="hover:text-neon-green transition-colors" data-testid="footer-link-discord">Discord</a></li>
               <li><a href="#join" className="hover:text-neon-green transition-colors" data-testid="footer-link-join">Join Us</a></li>
-              <li><a href="#leader" className="hover:text-neon-green transition-colors" data-testid="footer-link-leader">Our Leader</a></li>
             </ul>
           </div>
           

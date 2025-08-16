@@ -26,9 +26,6 @@ export default function Navigation() {
             <a href="#join" className="hover:text-neon-green transition-colors" data-testid="nav-join">
               Join
             </a>
-            <a href="#leader" className="hover:text-neon-blue transition-colors" data-testid="nav-leader">
-              Leader
-            </a>
           </div>
           
           {/* Mobile Menu Button */}
@@ -57,9 +54,6 @@ export default function Navigation() {
             </a>
             <a href="#join" className="block hover:text-neon-green transition-colors py-2" data-testid="mobile-nav-join">
               Join
-            </a>
-            <a href="#leader" className="block hover:text-neon-blue transition-colors py-2" data-testid="mobile-nav-leader">
-              Leader
             </a>
           </div>
         )}
