@@ -41,11 +41,11 @@ export default function JoinSection() {
             
             
             {/* Application Steps */}
-            <div className="bg-gradient-to-br from-neon-green/10 via-neon-blue/10 to-neon-purple/10 border border-neon-green/30 rounded-xl p-8 mb-8">
+            <div className="bg-gradient-to-br from-neon-green/20 via-neon-blue/20 to-neon-purple/20 border-2 border-neon-green/50 rounded-xl p-8 mb-8 shadow-2xl">
               <h4 className="font-orbitron font-bold text-2xl mb-6 neon-green text-center">HOW TO JOIN MIB</h4>
               
               <div className="space-y-6">
-                <div className="flex items-center space-x-4 p-4 bg-darker-gray rounded-lg border border-neon-green/20">
+                <div className="flex items-center space-x-4 p-4 bg-darker-gray/80 rounded-lg border-2 border-neon-green/40 backdrop-blur-sm">
                   <div className="w-12 h-12 bg-neon-green text-black rounded-full flex items-center justify-center font-orbitron font-bold text-xl">
                     1
                   </div>
@@ -62,7 +62,7 @@ export default function JoinSection() {
                   </div>
                 </div>
                 
-                <div className="flex items-center space-x-4 p-4 bg-darker-gray rounded-lg border border-neon-blue/20">
+                <div className="flex items-center space-x-4 p-4 bg-darker-gray/80 rounded-lg border-2 border-neon-blue/40 backdrop-blur-sm">
                   <div className="w-12 h-12 bg-neon-blue text-black rounded-full flex items-center justify-center font-orbitron font-bold text-xl">
                     2
                   </div>
@@ -72,7 +72,7 @@ export default function JoinSection() {
                   </div>
                 </div>
                 
-                <div className="flex items-center space-x-4 p-4 bg-darker-gray rounded-lg border border-neon-purple/20">
+                <div className="flex items-center space-x-4 p-4 bg-darker-gray/80 rounded-lg border-2 border-neon-purple/40 backdrop-blur-sm">
                   <div className="w-12 h-12 bg-neon-purple text-black rounded-full flex items-center justify-center font-orbitron font-bold text-xl">
                     3
                   </div>
@@ -82,7 +82,7 @@ export default function JoinSection() {
                   </div>
                 </div>
                 
-                <div className="flex items-center space-x-4 p-4 bg-darker-gray rounded-lg border border-neon-gold/20">
+                <div className="flex items-center space-x-4 p-4 bg-darker-gray/80 rounded-lg border-2 border-neon-gold/40 backdrop-blur-sm">
                   <div className="w-12 h-12 bg-neon-gold text-black rounded-full flex items-center justify-center font-orbitron font-bold text-xl">
                     4
                   </div>
